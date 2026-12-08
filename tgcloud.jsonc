@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  // Каждые 10 минут бот сам проверяет сайт расписания (время — UTC, но тут неважно).
+  "schedules": {
+    "refresh-schedule": { "task": "refresh", "cron": "*/10 * * * *" }
+  }
+}
